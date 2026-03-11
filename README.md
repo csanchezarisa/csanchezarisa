@@ -5,15 +5,9 @@
 ###
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/cristobal-sanchez-arisa" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/ulkiobal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="https://twitter.com/ulkiobal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
+  <a href="https://www.linkedin.com/in/cristobal-sanchez-arisa"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/ulkiobal"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="25" alt="Instagram" /></a>
+  <a href="https://twitter.com/ulkiobal"><img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&style=for-the-badge" height="25" alt="Twitter" /></a>
 </div>
 
 ###
@@ -26,7 +20,7 @@
 
 ###
 
-<p align="left">I'm Cristóbal Sánchez from Spain!<br><br>- 🔭 I’m working as Software Engineer<br>- 📚 I'm currently learning Software Engineering at UOC<br>- ⚡ In my free time I code for hobby</p>
+<p align="left">I'm Cristóbal Sánchez from Spain!<br><br>- 🔭 I’m working as Software Engineer<br>- ⚡ In my free time I code for hobby</p>
 
 ###
 
