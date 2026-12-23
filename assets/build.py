@@ -17,7 +17,7 @@ import uharfbuzz as hb
 SITE, FONT = Path(sys.argv[1]), sys.argv[2]
 OUT = Path(__file__).parent
 
-SLATE, DARK, RAISED = "#282c34", "#212529", "#343a40"
+SLATE, RAISED = "#282c34", "#343a40"
 CORAL, BLUSH, MAROON = "#f56565", "#fed7d7", "#822727"
 MIST, INK, WHITE = "#cbd5e0", "#1a202c", "#fff"
 
@@ -43,17 +43,10 @@ en, profile, system = source("src/i18n/en.ts"), source("src/data/profile.ts"), s
 en = en[en.index("export const en"):]
 hero = find(r"\n  hero: \{(.*?)\n  \},", en)
 labels = dict(re.findall(r"(\w+): '([^']*)'", find(r"\n  map: \{(.*?)\n  \},", en)))
-headings = dict(re.findall(r"(\w+): '([^']*)'", find(r"\n  stack: \{(.*?)\n  \},", en)))
-contact = dict(re.findall(r"(\w+): '([^']*)'", find(r"\n  contact: \{(.*?)\n  \},", en)))
-stack = {key: strings(items) for key, items in
-         re.findall(r"(\w+): \[(.*?)\]", find(r"const stack = \{(.*?)\n\} as const", profile), re.S)}
-icons = {name.strip("'"): path for name, path in
-         re.findall(r"^  ('[^']+'|\w+):\s*'([^']+)'", source("src/data/tech-icons.ts"), re.M)}
 nodes = re.findall(r"\{ x: (\d+), y: (\d+), w: (\d+), label: labels\.(\w+), tech: '([^']*)'(, main: true)? \}", system)
 wires = re.findall(r"\{ d: '([^']+)', at: ([\d.]+) \}", system)
 
 NAME = find(r"name: '([^']*)'", profile)
-EMAIL = find(r"email: '([^']*)'", profile)
 ROLE = find(r"role: '([^']*)'", hero)
 LEAD = find(r"lead: '([^']*)'", hero)
 PHRASES = strings(find(r"phrases: \[(.*?)\]", hero))
@@ -223,42 +216,6 @@ def build_hero():
     save("hero-mobile.svg", 480, end + 40, draw_name(36, 104, 80) + role + lead, f"{NAME}, {ROLE}", SLATE, role_css)
 
 
-def build_stack(name, width, margin, label_width, size):
-    parts, y = [], margin
-    for key, items in stack.items():
-        also = key == "also"
-        font = (size * 0.72, 400, 100) if also else (size, 600, 108)
-        fill, line = (MIST if also else WHITE), font[0] * (1.7 if also else 1.5)
-        left = margin + label_width
-        parts.append(text(headings[key], margin, y + size * 0.75, size * 0.68, MIST))
-        if not label_width:
-            y += size * 1.35
-        x, baseline = left, y + size * 0.8
-        for item in items:
-            icon = None if also else icons.get(item)
-            indent = font[0] * 1.35 if icon else 0
-            item_width = indent + shape(item, *font)[1]
-            if x > left and x + item_width > width - margin:
-                x, baseline = left, baseline + line
-            if icon:
-                parts.append(f'<path transform="translate({x:.1f} {baseline - font[0] * 0.85:.1f}) scale({font[0] / 24:.3f})" fill="{MIST}" d="{icon}"/>')
-            parts.append(text(item, x + indent, baseline, font[0], fill, *font[1:]))
-            x += item_width + font[0] * 1.1
-        y = baseline + size * 1.3
-    save(name, width, y - size * 1.3 + margin * 0.85, "".join(parts), headings["title"], DARK)
-
-
-def build_contact(name, width, margin, title_size, email_size):
-    y = margin + title_size * 0.75
-    title = text(contact["title"], margin, y, title_size, WHITE, 750, 118, -0.02)
-    body, y = paragraph(contact["text"], margin, y + title_size * 0.6 + 26, 22, MIST, min(width - 2 * margin, 560))
-    y += email_size + 38
-    email_width = shape(EMAIL, email_size, 750, 112, -0.02)[1]
-    line = f'<rect x="{margin}" y="{y + email_size * 0.25:.1f}" width="{email_width:.1f}" height="{email_size * 0.1:.1f}" fill="{CORAL}"/>'
-    email = text(EMAIL, margin, y, email_size, WHITE, 750, 112, -0.02)
-    save(name, width, y + margin, title + body + line + email, f'{contact["title"]}: {EMAIL}', RAISED)
-
-
 def build_button(name, label, fill):
     path, width = shape(label, 19, 700)
     total = width + 52
@@ -270,10 +227,6 @@ def build_button(name, label, fill):
 
 
 build_hero()
-build_stack("stack.svg", 1200, 56, 240, 26)
-build_stack("stack-mobile.svg", 480, 32, 0, 26)
-build_contact("contact.svg", 1200, 72, 46, 46)
-build_contact("contact-mobile.svg", 480, 32, 34, 30)
 build_button("button-website.svg", "sanchezarisa.com", CORAL)
 build_button("button-email.svg", find(r"primary: '([^']*)'", hero), RAISED)
 build_button("button-linkedin.svg", "LinkedIn", RAISED)
