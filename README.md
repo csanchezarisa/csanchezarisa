@@ -1,90 +1,70 @@
-<div align="center">
-  <img height="250" src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/refs/heads/main/csanchezarisa_icon.gif"  />
-</div>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/hero-mobile.svg">
+  <img src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/hero.svg" width="100%" alt="Cristóbal Sánchez Arisa, software engineer. I design, build and connect business applications, from the screens people use to the cloud services behind them.">
+</picture>
 
-###
+<p>
+  <a href="https://sanchezarisa.com/"><img src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/button-website.svg" height="40" alt="Visit sanchezarisa.com"></a>
+  <a href="mailto:hello@sanchezarisa.com"><img src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/button-email.svg" height="40" alt="Get in touch by email"></a>
+  <a href="https://www.linkedin.com/in/cristobal-sanchez-arisa/"><img src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/button-linkedin.svg" height="40" alt="LinkedIn"></a>
+</p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/cristobal-sanchez-arisa"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/ulkiobal"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="25" alt="Instagram" /></a>
-  <a href="https://twitter.com/ulkiobal"><img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&style=for-the-badge" height="25" alt="Twitter" /></a>
-</div>
+## About me
 
-###
+<img align="right" width="25%" src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/csanchezarisa_icon.gif" alt="Cartoon of Cristóbal writing at a desk, with a cat on the windowsill">
 
-<h1 align="center">Hello there, fellow <code><𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/></code>! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+I’m Cristóbal, a software engineer based in Catalonia, Spain. I specialise in enterprise backends, mainly with Java and Spring, and in getting systems that belong to different organisations to exchange information securely and reliably.
 
-###
+SanchezArisa is my own brand. When you get in touch, you deal directly with the person who designs and builds your software.
 
-<h3 align="left">👩‍💻  About Me</h3>
+I speak Catalan and Spanish as native languages, and English at full professional level.
 
-###
+<br clear="both">
 
-<p align="left">I'm Cristóbal Sánchez from Spain!<br><br>- 🔭 I’m working as Software Engineer<br>- ⚡ In my free time I code for hobby</p>
+## Services
 
-###
+I can join your team, take on a specific piece of work or advise on a technical decision.
 
-<h3 align="left">🛠 Languages and tools</h3>
+- **Software development.** Web applications and business systems, backend and frontend. Mostly Java with Spring Boot or Python on the server, and Angular in the browser.
+- **API and system integration.** REST APIs that connect your applications with each other and with third parties, with authentication and authorisation built in.
+- **Cloud architecture on AWS.** Serverless and container-based systems, with automated deployments so that releasing a change is routine.
+- **Data and databases.** Relational, NoSQL and graph databases: choosing the right one, modelling the data and moving it between systems.
+- **Technical consulting.** A second opinion on architecture, security or technology choices before you commit time and budget to them.
+- **Maintenance and support.** Fixes, upgrades and new features for applications already in production, including ones that somebody else wrote.
 
-###
+## Technologies I work with
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" height="40" alt="markdown logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="windows8 logo"  />
-</div>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/stack-mobile.svg">
+  <img src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/stack.svg" width="100%" alt="Backend: Java, Spring Boot, Spring Security, Python, Django, Flask, Node.js, Express. Frontend: Angular, TypeScript, JavaScript. Data: PostgreSQL, DynamoDB, Snowflake, GraphDB. Cloud and deployment: AWS, Lambda, API Gateway, SQS, S3, Kubernetes, Amazon EKS, Step Functions, EventBridge. Integration and security: REST APIs, OAuth2, Microservices. Also used: React, Laravel, MySQL, SQL Server, MongoDB, Elasticsearch, Azure, Docker, GitHub Actions, Jenkins, SonarQube.">
+</picture>
 
-###
+## Experience
 
-<h3 align="left">🔥   My Stats :</h3>
+**Full-stack developer**<br>
+Evolf, a Merkle solution, July 2023 to present
 
-###
+**Solutions Assistant, full-stack developer**<br>
+NTT DATA (formerly everis), June 2021 to July 2023
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=csanchezarisa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1&cache_seconds=86400" height="250" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=csanchezarisa&locale=en&hide_title=false&layout=compact&langs_count=6&theme=dracula&hide_border=false&order=2&hide=php,blade,shaderlab,pug,hlsl&cache_seconds=86400" height="250" alt="languages graph"  />
-</div>
+**Junior developer, work-study programme**<br>
+everis, October 2020 to May 2021
 
-###
+**IT technician**<br>
+Corporació de Salut del Maresme i la Selva, November 2018 to September 2020
+
+There is more detail, and my education, on [sanchezarisa.com](https://sanchezarisa.com/#experience).
+
+## On GitHub
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=csanchezarisa&show_icons=true&include_all_commits=true&count_private=true&locale=en&hide_border=true&border_radius=14&bg_color=282c34&title_color=ffffff&text_color=cbd5e0&icon_color=f56565&ring_color=f56565&cache_seconds=86400" height="180" alt="GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=csanchezarisa&locale=en&layout=compact&langs_count=6&hide=php,blade,shaderlab,pug,hlsl&hide_border=true&border_radius=14&bg_color=282c34&title_color=ffffff&text_color=cbd5e0&cache_seconds=86400" height="180" alt="Most used languages">
+</p>
+
+<a href="mailto:hello@sanchezarisa.com">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/contact-mobile.svg">
+    <img src="https://raw.githubusercontent.com/csanchezarisa/csanchezarisa/main/assets/contact.svg" width="100%" alt="Tell me what you need. Write a few lines about your project or your question. English, Spanish or Catalan, whichever you prefer. hello@sanchezarisa.com">
+  </picture>
+</a>
